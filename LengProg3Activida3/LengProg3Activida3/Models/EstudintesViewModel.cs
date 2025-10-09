@@ -1,0 +1,61 @@
+﻿
+
+
+using System.ComponentModel.DataAnnotations;
+
+namespace Actividad3LengProg3.Models
+{
+    public class EstudianteViewModel
+    {
+        [Required(ErrorMessage = "El nombre es obligatorio")]
+        [StringLength(100)]
+        public required string NombreCompleto { get; set; }
+
+        [Required(ErrorMessage = "La matrícula es obligatoria")]
+        [StringLength(15, MinimumLength = 6)]
+        public required string Matricula { get; set; }
+
+        [Required]
+        public required string Carrera { get; set; }
+
+        [Required]
+        public required string Recinto { get; set; }
+
+        [Required]
+        [EmailAddress]
+        public required string CorreoInstitucional { get; set; }
+
+        [Phone]
+        [MinLength(10)]
+        public required string Celular { get; set; }
+
+        [Phone]
+        [MinLength(10)]
+        public required string Telefono { get; set; }
+
+        [Required]
+        [StringLength(200)]
+        public required string Direccion { get; set; }
+
+        [Required]
+        [DataType(DataType.Date)]
+        public DateTime FechaNacimiento { get; set; }
+
+        [Required]
+        public required string Genero { get; set; }
+
+        [Required]
+        public required string Turno { get; set; }
+
+        public bool EstaBecado { get; set; }
+
+        [Range(0, 100)]
+        public int? PorcentajeBeca { get; set; }
+    }
+}
+namespace LengProg3Activida3.Models
+{
+    public class EstudintesViewModel
+    {
+    }
+}

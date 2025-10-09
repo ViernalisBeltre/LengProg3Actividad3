@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - LengProg3Activida3</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    <style>
+    
+        body {
+            background: linear-gradient(135deg, #eef2f3, #cfd9df);
+            font-family: 'Segoe UI', sans-serif;
+            color: #333;
+            min-height: 100vh;
+        }
+
+        header.navbar {
+            background: linear-gradient(90deg, #007bff, #00b4d8);
+            color: white;
+        }
+
+            header.navbar a.nav-link, header.navbar .navbar-brand {
+                color: white !important;
+                font-weight: 500;
+            }
+
+                header.navbar a.nav-link:hover {
+                    text-decoration: underline;
+                }
+
+        main.container {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin-top: 40px;
+            margin-bottom: 60px;
+        }
+
+       
+        footer {
+            background: linear-gradient(90deg, #007bff, #00b4d8);
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            border-top: 2px solid #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <!-
+    <header class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" asp-area="" asp-controller="Home" asp-action="Index">
+                LengProg3Activida3
+            </a>
+            <nav class="navbar-nav ms-auto">
+                <a class="nav-link" asp-controller="Home" asp-action="Index">Inicio</a>
+                <a class="nav-link" asp-controller="Estudiantes" asp-action="Index">Estudiantes</a>
+                <a class="nav-link" asp-controller="Home" asp-action="Privacy">Privacidad</a>
+            </nav>
+        </div>
+    </header>
+
+    
+    <main class="container">
+        @RenderBody()
+    </main>
+
+    
+    <footer>
+        <div class="container">
+            Viernalis 2025 
+        </div>
+    </footer>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
